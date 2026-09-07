@@ -1,69 +1,161 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
+    <main className="min-h-screen px-6 py-12 sm:px-12 md:px-20 lg:px-32 max-w-3xl mx-auto">
+      {/* Name */}
+      <h1 className="text-2xl sm:text-2xl font-semibold tracking-tight mb-4" style={{ color: 'hsl(150, 40%, 55%)' }}>
+        Raffy Leong
+      </h1>
+
+      {/* Tagline */}
+      <p className="text-base mb-16" style={{ color: 'hsl(0, 0%, 65%)' }}>
+        building products that solve real problems.
+      </p>
+
+      {/* About */}
+      <section className="mb-16">
+        <h2 className="text-sm uppercase tracking-widest mb-6" style={{ color: 'hsl(0, 0%, 45%)' }}>
+          about
+        </h2>
+        <p className="text-[15px] leading-relaxed" style={{ color: 'hsl(0, 0%, 65%)' }}>
+          i&apos;m a self-taught developer with a product mindset. At a young age, I have always been passionate about
+          design. Having a background and degree in furniture and product design, with the skills and knowledge of a designer, I
+          have an advantage of seeing the user needs to produce a more user-friendly experience. My goal is to build a product that
+          real users can use, solving their problem or better their daily lives.
+        </p>
+      </section>
+
+      {/* Projects */}
+      <section className="mb-16">
+        <h2 className="text-sm uppercase tracking-widest mb-6" style={{ color: 'hsl(0, 0%, 45%)' }}>
+          projects
+        </h2>
+        <div className="space-y-6">
+          {/* Projects 1 - House Comparison App */}
+          <TimelineEntry year="2026">
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              href=""
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline inline-flex items-center gap-0.5"
+              style={{ color: 'hsl(150, 40%, 55%)' }}
             >
-              Templates
-            </a>{" "}
-            or the{" "}
+              House Comparison App
+              <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
+            </a>
+            , help people find the perfect home.
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · node.js · TypeScript · MongoDB · Tailwind CSS · Render · Netlify</span>
+          </TimelineEntry>
+          {/* Projects 2 - Job Post Analyzer */}
+          <TimelineEntry year="2025">
             <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              href="https://job-analyzer.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline inline-flex items-center gap-0.5"
+              style={{ color: 'hsl(150, 40%, 55%)' }}
             >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+              Job Post Analyzer
+              <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
+            </a>
+            , A React application that analyzes job descriptions against your profile with a 4-step workflow, providing detailed match percentages and actionable insights.
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · node.js · TypeScript · MongoDB · Tailwind CSS · Render · Netlify</span>
+          </TimelineEntry>
+          {/* Projects 3 - Relocation Bridge*/}
+          <TimelineEntry year="2025">
+            <a
+              href="https://relocation-bridge.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline inline-flex items-center gap-0.5"
+              style={{ color: 'hsl(150, 40%, 55%)' }}
+            >
+              Relocation Bridge
+              <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
+            </a>
+            , helps professionals compare relocation costs, salaries, and visa options when moving from Asia to the UK. Built with a 4-step workflow providing personalized financial insights based on real data.
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · TypeScript · Node.js · Express · MongoDB · Tailwind CSS · Render · Netlify</span>
+          </TimelineEntry>
+          {/* Projects 4 - HeHe Studio */}
+          <TimelineEntry year="2025">
+            <a
+              href="https://hehestudio.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline inline-flex items-center gap-0.5"
+              style={{ color: 'hsl(150, 40%, 55%)' }}
+            >
+              HeHe Studio (Client Project)
+              <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
+            </a>
+            , A custom-designed portfolio website built for a freelance client to showcase creative work and services.
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · TypeScript · Tailwind CSS · Netlify Deployment</span>
+          </TimelineEntry>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
+      </section>
+
+      {/* Experience */}
+      <section className="mb-16">
+        <h2 className="text-sm uppercase tracking-widest mb-6" style={{ color: 'hsl(0, 0%, 45%)' }}>
+          experience
+        </h2>
+        <div className="space-y-6">
+          {/* Experience - Macau Pass */}
+          <TimelineEntry year="2025-2026">
+            Junior Product manager at {''}
+            <a href="#" className="hover:underline" style={{ color: 'hsl(150, 40%, 55%)' }}>
+              Macau Pass
+            </a>
+            .
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 50%)' }}>Bridged product and engineering teams by translating user stories into technical specs, reducing sprint planning overhead 15%.</span>
+          </TimelineEntry>
+          {/* Experience - China Railway Group */}
+          <TimelineEntry year="2022 - 2024">
+            Junior BIM Engineer at{' '}
+            <a href="#" className="hover:underline" style={{ color: 'hsl(150, 40%, 55%)' }}>
+              China Railway Group Limited - Macau, China
+            </a>
+            .
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 50%)' }}>Coordinated cross-functional teams across large-scale infrastructure engineering projects.</span>
+          </TimelineEntry>
+        </div>
+      </section>
+
+      {/* Contact / Social Links */}
+      <section className="mb-20">
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
+          <a href="https://github.com/RaffyLeong" style={{ color: 'hsl(150, 40%, 55%)' }} className="hover:underline">
+            Github
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+          <a href="https://www.linkedin.com/in/ka-fong-leong/" style={{ color: 'hsl(150, 40%, 55%)' }} className="hover:underline">
+            Linkedin
+          </a>
+          <a href="raffy36249@gmail.com" style={{ color: 'hsl(150, 40%, 55%)' }} className="hover:underline">
+            Email
           </a>
         </div>
-      </main>
+      </section>
+    </main>
+  )
+}
+
+function TimelineEntry({ year, children }: { year: string; children: React.ReactNode }) {
+  return (
+    <div className="flex gap-6 sm:gap-10">
+      <span
+        className="text-[15px] font-medium shrink-0 w-16 sm:w-24 text-right tabular-nums whitespace-nowrap"
+        style={{ color: 'hsl(0, 0%, 85%)' }}
+      >
+        {year}
+      </span>
+      <p className="text-[15px] leading-relaxed" style={{ color: 'hsl(0, 0%, 65%)' }}>
+        {children}
+      </p>
     </div>
-  );
+  )
 }
