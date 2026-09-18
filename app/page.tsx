@@ -8,7 +8,7 @@ export default function Home() {
 
       {/* Tagline */}
       <p className="text-base mb-16" style={{ color: 'hsl(0, 0%, 65%)' }}>
-        building products that solve real problems.
+        self-taught developer building products people actually use.
       </p>
 
       {/* About */}
@@ -18,9 +18,9 @@ export default function Home() {
         </h2>
         <p className="text-[15px] leading-relaxed" style={{ color: 'hsl(0, 0%, 65%)' }}>
           i&apos;m a self-taught developer with a product mindset. At a young age, I have always been passionate about
-          design. Having a background and degree in furniture and product design, with the skills and knowledge of a designer, I
-          have an advantage of seeing the user needs to produce a more user-friendly experience. My goal is to build a product that
-          real users can use, solving their problem or better their daily lives.
+          design. Having a background and degree in furniture and product design, with the skills and knowledge of a designer, 
+          I have an advantage of seeing the user needs to produce a more user-friendly experience. 
+          My goal is to build products real people use, not just portfolio pieces.
         </p>
       </section>
 
@@ -30,7 +30,7 @@ export default function Home() {
           projects
         </h2>
         <div className="space-y-6">
-          {/* Projects 1 - House Comparison App */}
+          {/* Projects 1 - Zentic (Beta) */}
           <TimelineEntry year="2026">
             <a
               href=""
@@ -39,12 +39,12 @@ export default function Home() {
               className="hover:underline inline-flex items-center gap-0.5"
               style={{ color: 'hsl(150, 40%, 55%)' }}
             >
-              House Comparison App
+              Zentic (Beta)
               <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
             </a>
-            , help people find the perfect home.
+            , a property comparison tool that helps house hunters choose between properties with side by side comparisons, pros/cons, and highlighted differences.
             <br />
-            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · node.js · TypeScript · MongoDB · Tailwind CSS · Render · Netlify</span>
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · Next.js · TypeScript · PostgreSQL(Neon) · Tailwind CSS · Prisma · Vercel</span>
           </TimelineEntry>
           {/* Projects 2 - Job Post Analyzer */}
           <TimelineEntry year="2025">
