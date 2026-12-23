@@ -8,7 +8,7 @@ export default function Home() {
 
       {/* Tagline */}
       <p className="text-base mb-16" style={{ color: 'hsl(0, 0%, 65%)' }}>
-        self-taught developer building products people actually use.
+        Full-Stack Developer | CompTIA Security+ | Product-minded Builder
       </p>
 
       {/* About */}
@@ -17,10 +17,8 @@ export default function Home() {
           about
         </h2>
         <p className="text-[15px] leading-relaxed" style={{ color: 'hsl(0, 0%, 65%)' }}>
-          i&apos;m a self-taught developer with a product mindset. At a young age, I have always been passionate about
-          design. Having a background and degree in furniture and product design, with the skills and knowledge of a designer, 
-          I have an advantage of seeing the user needs to produce a more user-friendly experience. 
-          My goal is to build products real people use, not just portfolio pieces.
+          Self-taught full-stack developer with a product and design background. I build practical web apps with React, TypeScript, Node.js and CI/CD, and 
+          recently passed CompTIA Security+ with a defensive Python log-analysis project. Looking for junior full-stack, application security or DevSecOps roles.
         </p>
       </section>
 
@@ -30,23 +28,41 @@ export default function Home() {
           projects
         </h2>
         <div className="space-y-6">
-          {/* Projects 1 - Zentic (Beta) */}
+          {/* Projects 1 - SSH Brute-Force Detector */}
           <TimelineEntry year="2026">
             <a
-              href=""
+              href="https://github.com/RaffyLeong/SSH-log-force-detector"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:underline inline-flex items-center gap-0.5"
               style={{ color: 'hsl(150, 40%, 55%)' }}
             >
-              Zentic (Beta)
+              SSH Brute-Force Detector
+              <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
+            </a>
+            , a Python CLI tool that parses Linux auth logs to detect SSH brute-force attacks.
+            <br />
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>Python · SQL · Linux</span>
+          </TimelineEntry>
+
+          {/* Projects 2 - Zentic */}
+          <TimelineEntry year="2026">
+            <a
+              href="https://zentic-one.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline inline-flex items-center gap-0.5"
+              style={{ color: 'hsl(150, 40%, 55%)' }}
+            >
+              Zentic
               <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
             </a>
             , a property comparison tool that helps house hunters choose between properties with side by side comparisons, pros/cons, and highlighted differences.
             <br />
             <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · Next.js · TypeScript · PostgreSQL(Neon) · Tailwind CSS · Prisma · Vercel</span>
           </TimelineEntry>
-          {/* Projects 2 - Job Post Analyzer */}
+
+          {/* Projects 3 - Job Post Analyzer */}
           <TimelineEntry year="2025">
             <a
               href="https://job-analyzer.netlify.app/"
@@ -58,11 +74,12 @@ export default function Home() {
               Job Post Analyzer
               <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
             </a>
-            , A React application that analyzes job descriptions against your profile with a 4-step workflow, providing detailed match percentages and actionable insights.
+            , a full-stack job-matching platform with a 4-step workflow, providing detailed match percentages and actionable insights.
             <br />
-            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · node.js · TypeScript · MongoDB · Tailwind CSS · Render · Netlify</span>
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · TypeScript · Tailwind CSS · Node.js · MongoDB ·  Render · Netlify</span>
           </TimelineEntry>
-          {/* Projects 3 - Relocation Bridge*/}
+          
+          {/* Projects 4 - Relocation Bridge*/}
           <TimelineEntry year="2025">
             <a
               href="https://relocation-bridge.netlify.app/"
@@ -76,23 +93,7 @@ export default function Home() {
             </a>
             , helps professionals compare relocation costs, salaries, and visa options when moving from Asia to the UK. Built with a 4-step workflow providing personalized financial insights based on real data.
             <br />
-            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · TypeScript · Node.js · Express · MongoDB · Tailwind CSS · Render · Netlify</span>
-          </TimelineEntry>
-          {/* Projects 4 - HeHe Studio */}
-          <TimelineEntry year="2025">
-            <a
-              href="https://hehestudio.netlify.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:underline inline-flex items-center gap-0.5"
-              style={{ color: 'hsl(150, 40%, 55%)' }}
-            >
-              HeHe Studio (Client Project)
-              <span aria-hidden="true" className="text-[0.7em] opacity-70">↗</span>
-            </a>
-            , A custom-designed portfolio website built for a freelance client to showcase creative work and services.
-            <br />
-            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · TypeScript · Tailwind CSS · Netlify Deployment</span>
+            <span style={{ color: 'hsl(0, 0%, 45%)' }}>React · TypeScript · Tailwind CSS · Node.js · MongoDB ·  Render · Netlify</span>
           </TimelineEntry>
         </div>
       </section>
